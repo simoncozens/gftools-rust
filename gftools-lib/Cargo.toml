@@ -1,7 +1,7 @@
 [package]
 name = "gftools"
 description = "Font manipulation library used by Google Fonts"
-version = "0.1.0"
+version = "0.1.1"
 authors.workspace = true
 license.workspace = true
 edition.workspace = true
