@@ -1552,7 +1552,7 @@ dependencies = [
 [[package]]
 name = "fontspector-checkapi"
 version = "1.10.0"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "fontdrasil 1.0.0",
  "fontspector-checkhelper",
@@ -1575,7 +1575,7 @@ dependencies = [
 [[package]]
 name = "fontspector-checkhelper"
 version = "1.1.1"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "darling",
  "proc-macro2",
@@ -1586,7 +1586,7 @@ dependencies = [
 [[package]]
 name = "fontspector-hotfix"
 version = "0.7.0"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "clap",
  "dialoguer",
@@ -1603,7 +1603,7 @@ dependencies = [
 [[package]]
 name = "fontspector-profile-googlefonts"
 version = "1.10.1"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "edit-distance",
  "fontspector-checkapi",
@@ -1627,7 +1627,7 @@ dependencies = [
 [[package]]
 name = "fontspector-profile-opentype"
 version = "1.8.0"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "fontspector-checkapi",
  "fontspector-checkhelper",
@@ -1642,7 +1642,7 @@ dependencies = [
 [[package]]
 name = "fontspector-profile-universal"
 version = "1.10.0"
-source = "git+https://github.com/fonttools/fontspector#9b46f06de3d120aef2df34944e772054225adb10"
+source = "git+https://github.com/fonttools/fontspector#5562435ae0d73720ae3a4ddcfdcc3a1e3e0747a5"
 dependencies = [
  "fontdrasil 1.0.0",
  "fontspector-checkapi",
@@ -1651,7 +1651,7 @@ dependencies = [
  "humansize",
  "itertools 0.15.0",
  "kurbo",
- "linesweeper 0.5.0",
+ "linesweeper",
  "log",
  "ordered-float",
  "reqwest 0.12.28",
@@ -1872,7 +1872,7 @@ dependencies = [
 
 [[package]]
 name = "gftools"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "chrono",
  "fontspector-hotfix",
@@ -1881,7 +1881,7 @@ dependencies = [
  "google-fonts-languages",
  "itertools 0.14.0",
  "kurbo",
- "linesweeper 0.4.0",
+ "linesweeper",
  "log",
  "pretty_assertions",
  "protobuf",
@@ -3924,19 +3924,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d"
 dependencies = [
  "libc",
-]
-
-[[package]]
-name = "linesweeper"
-version = "0.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9c19728333c060c6569a53c9a0e56c4be0df52cb4e6e07a8fbe16084cecce769"
-dependencies = [
- "arrayvec 0.7.8",
- "kurbo",
- "polycool",
- "rustc-hash",
- "smallvec",
 ]
 
 [[package]]

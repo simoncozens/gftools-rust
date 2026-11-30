@@ -45,7 +45,7 @@ fontspector-hotfix = { version = "0.7.0", git = "https://github.com/fonttools/fo
 # Linebender and friends
 norad = "0.19.2"
 kurbo = "0.13"
-linesweeper = "0.4.0"
+linesweeper = "0.5.0"
 
 # Random Rust crates
 anyhow = "1.0.104"
