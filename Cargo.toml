@@ -27,17 +27,17 @@ tilvisan = { version = "0.2.2", features = ["cli"] }
 skeravar = "1.1.0"
 
 # Babelfont
-babelfont = { version = "0.2.6" }
+babelfont = { version = "0.2.7" }
 fontmerge = { version = "0.2.3" }
 
 # Google Fonts
 gf-metadata = "0.2.0"
-google-fonts-axisregistry = "0.5.0"
+google-fonts-axisregistry = "0.6.0"
 google-fonts-glyphsets = "1.1.1"
 google-fonts-subsets = "0.202602.1"
 
 # Fontspector
-fontspector-hotfix = { version = "0.7.0", git = "https://github.com/fonttools/fontspector", default-features = false, features = [
+fontspector-hotfix = { version = "0.8.1", git = "https://github.com/fonttools/fontspector", default-features = false, features = [
     "profiles",
 ] }
 
@@ -90,9 +90,8 @@ zip = "7.2.0"
 tabled = "0.22.0"
 gftools = { path = "gftools-lib", version = "0.1.0-alpha" }
 chrono = "0.4.45"
-scraper = "0.23.1"
-gix = "0.87.1"
-gix-refspec = "0.45.1"
+scraper = "0.29.0"
+gix = "0.91.0"
 
 # The profile that 'dist' will build with
 [profile.dist]
