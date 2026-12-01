@@ -5,7 +5,6 @@ use gix::object::tree::diff::{Action, ChangeDetached};
 use serde::Serialize;
 use serde_json::Value;
 use serde_json::ser::PrettyFormatter;
-use std::convert::Infallible;
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
@@ -310,7 +309,7 @@ pub fn repo_commits(path: &Path) -> Result<Vec<CommitInfo>, GftoolsError> {
                 // which adds a family directory stops looking like it is all
                 // additions.
                 if is_tree {
-                    return Ok::<_, Infallible>(Action::Continue(()));
+                    return Ok(Action::Continue(()));
                 }
                 all_added &= added;
                 let path = String::from_utf8_lossy(&location);
@@ -322,7 +321,7 @@ pub fn repo_commits(path: &Path) -> Result<Vec<CommitInfo>, GftoolsError> {
                 } else if path.ends_with("info.pb") {
                     designer = true;
                 }
-                Ok::<_, Infallible>(Action::Continue(()))
+                Ok(Action::Continue(()))
             })
             .map_err(|e| GftoolsError::Git(format!("Failed to diff trees: {e}")))?;
 
